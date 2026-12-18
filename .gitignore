@@ -1,0 +1,41 @@
+# SwiftPM caches and generated Xcode files
+.build/
+.swiftpm/
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+*.xcuserstate
+DerivedData/
+
+# App bundles, installers, and debug symbols
+dist/
+*.app/
+*.dmg
+*.pkg
+*.xcarchive/
+*.dSYM/
+*.dSYM.zip
+
+# Local scripts, logs, and temporary files
+temp/
+*.log
+*.tmp
+
+# Signing certificates, private keys, and provisioning profiles
+*.p12
+*.pfx
+*.pem
+*.key
+*.p8
+*.cer
+*.mobileprovision
+*.provisionprofile
+
+# macOS metadata and local editor settings
+.DS_Store
+._*
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
